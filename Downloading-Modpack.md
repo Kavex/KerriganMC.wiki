@@ -6,7 +6,7 @@
 
 ![](http://i.imgur.com/dvUx5Ij.png)
 
-* Paste **`https://www.technicpack.net/modpack/kerriganmc.983987`** into the search bar
+* Paste # **`https://www.technicpack.net/modpack/kerriganmc.983987`** into the search bar
 
 ![](http://i.imgur.com/SduWyRj.png)
 
