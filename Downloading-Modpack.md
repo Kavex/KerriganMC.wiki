@@ -13,3 +13,11 @@
 * Click install
 
 ![](http://i.imgur.com/8YMRxj2.png)
+
+* Once it downloads all the files, select KerriganMC under Modpacks
+
+![](http://i.imgur.com/mTKxTQa.png)
+
+* Click Play
+
+![](http://i.imgur.com/Lr47Laz.png)
