@@ -10,7 +10,7 @@
 
 ![](http://i.imgur.com/2TP7hLv.png)
 
-* Make sure 64bit is selected in the drop down and it it's not showing install this [Java x64](https://www.java.com/en/download/windows-64bit.jsp)
+* Make sure 64bit is selected in the drop down and if it's not showing install this [Java x64](https://www.java.com/en/download/windows-64bit.jsp)
 
 ![](http://i.imgur.com/XsAYBiT.png)
 
